@@ -1,0 +1,6 @@
+{
+  "name": "مداد — مركز نماذج الذكاء الاصطناعي",
+  "description": "تطبيق عربي موحد يجمع أدوات ودردشات نماذج الذكاء الاصطناعي مثل Gemini وChatGPT وClaude مع ربط مباشر للتطبيقات وتجهيز تثبيت APK عبر GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
